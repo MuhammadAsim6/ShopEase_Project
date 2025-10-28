@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">ShopEase</string>
+    <string name="logo_description">ShopEase Application Logo</string>
+    <string name="start_button_text">Get Started</string>
+    <string name="login">Login</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="sign_up">Sign up</string>
+    <string name="sign_in">Sign in</string>
+    <string name="full_name">Full name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="create_account">Create your new account</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="product_image">Product Image</string>
+    <string name="product_name">Product Name</string>
+
+    <string name="buy_now">Buy Now</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="product_details">Product Details</string>
+    <string name="enter_quantity">Enter quantity</string>
+    <string name="enter_shipping_address">Enter shipping address</string>
+    <string name="total_0_00">Total: $0.00</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="product_quantity_placeholder">Quantity: 1</string>
+    <string name="quantity_default">1</string>
+    <string name="cart_item_count_default">0</string>
+    <string name="new_collections">New Collections</string>
+    <string name="discount">Discount of 50% for first transaction</string>
+    <string name="shop_now">Shop Now!</string>
+    <string name="minus">-</string>
+    <string name="plus">+</string>
+    <string name="remove_from_cart">Remove from Cart</string>
+    <string name="your_cart">Your Cart</string>
+    <string name="summary">Summary</string>
+    <string name="product_name_label">Product Name</string>
+    <string name="price">Price</string>
+    <string name="checkout">Checkout</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+
+    <string name="mailing_address">Mailing Address</string>
+    <string name="payment_information">Payment Information</string>
+    <string name="credit_card">Credit Card</string>
+    <string name="debit_card">Debit Card</string>
+    <string name="card_holder_name">Card Holder Name</string>
+    <string name="card_number">Card Number</string>
+    <string name="cvv">CVV</string>
+    <string name="expiry_date">Expiry Date (MM/YY)</string>
+    <string name="submit_order">Submit Order</string>
+    <string name="thank_you">Thank you for your purchase!</string>
+    <string name="buy_more">Want to Buy More?</string>
+    <string name="search">Search</string>
+    <string name="logout">Logout</string>
+    <string name="go_to_cart">Go to Cart</string>
+
+    <string name="user_profile_image">User Profile Image</string>
+    <string name="user_example_com">user@example.com</string>
+
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">******</string>
+    <string name="already_have_account">Already have an Account?</string>
+    <string name="login_now">Login Now!</string>
+    <string name="home">Home</string>
+    <string name="buy">Buy</string>
+    <string name="profile">Profile</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="product_price_placeholder">$0.00</string>
+    <string name="product_description_placeholder">Description</string>
+    <string name="product_stock_quantity_placeholder">Stock: 0</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- ... other strings ... -->
+    <string name="contact_us">Contact Us</string>
+    <string name="email_icon">Email Icon</string>
+    <string name="phone_icon">Phone Icon</string>
+    <string name="website_icon">Website Icon</string>
+    <string name="address_icon">Address Icon</string>
+    <string name="social_media_icon">Social Media Icon</string>
+    <string name="email_address">support@shopease.com</string>
+    <string name="phone_number">+1-555-123-4567</string>
+    <string name="website_link">www.shopease.com</string>
+    <string name="address">123 Main Street, Anytown, USA</string>
+    <string name="social_media_links">Follow us on social media!</string>
+    <string name="enter_your_message">Enter your message here</string>
+    <string name="send_message">Send Message</string>
+    <string name="your_email">support@shopease.com</string>
+    <string name="your_phone">+1-555-123-4567</string>
+    <string name="your_website">https://www.shopease.com</string>
+    <string name="your_address">123 Main Street, Anytown, USA</string>
+    <string name="frequently_asked_questions">Frequently Asked Questions</string>
+    <string name="expand_collapse_icon">Expand/Collapse Icon</string>
+    <string name="search_questions">Search Questions</string>
+    <string name="menu_faq">FAQ</string>
+
+
+    <string name="profile_picture">Profile Picture</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="order_history">Order History</string>
+    <string name="change_password">Change Password</string>
+
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="cart">Cart</string>
+    <string name="about_us">About Us</string>
+
+
+</resources>

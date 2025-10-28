@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="colorWhite">#FFFFFFFF</color>
+    <color name="colorRed">#C11515</color>
+
+    <!-- App Theme Colors -->
+    <color name="background_color">#0ABBE7</color> <!-- Main background color -->
+    <color name="background_color_light">#83d6ea</color> <!-- Lighter background variant -->
+    <color name="primary_dark">#3262C4</color> <!-- Darker primary color -->
+    <color name="accent_color">#00A8E8</color> <!-- Accent color for highlights -->
+
+    <!-- Custom Grays -->
+    <color name="gray">#B0B0B0</color> <!-- Custom gray -->
+    <color name="gray_dark">#888888</color> <!-- Custom darker gray -->
+
+    <!-- Alternative Theme Colors -->
+    <color name="background_dark">#1B1B1C</color> <!-- Dark background -->
+    <color name="primary">#6200EE</color> <!-- Primary color -->
+    <color name="primary_light">#BB86FC</color> <!-- Light primary color -->
+    <color name="primary_darker">#3700B3</color> <!-- Darker primary color -->
+
+    <!-- Bottom Navigation Colors -->
+    <color name="bottom_nav_icon_color">#00A8E8</color> <!-- Example: Accent color -->
+    <color name="bottom_nav_text_color">#FF000000</color> <!-- Example: Black -->
+    <color name="bottom_nav_background">#FFFFFFFF</color> <!-- Example: White -->
+</resources>
